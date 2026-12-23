@@ -1,0 +1,40 @@
+name: gh-pages-uzdoom
+
+on:
+  push:
+    branches: [ "main" ]
+    paths: [ "wad/**" ]
+  pull_request:
+    branches: [ "main" ]
+    paths: [ "wad/**" ]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    contents: read
+    pages: write
+    id-token: write
+
+  runs-on: ubuntu-latest
+
+  steps:
+    - name: Checkout main branch
+      uses: actions/checkout@v4
+
+    - name: Checkout coi-serviceworker
+      uses: actions/checkout@v4
+      with:
+        repository: gzuidhof/coi-serviceworker
+        path: coi-serviceworker
+
+    - name: Make build script executable
+      run: util/build_uzdoom.sh
+
+    - name: Build
+      run: util/build_uzdoom.sh
+
+    - name: Upload to GitHub Pages
+      uses: actions/upload-pages-artifact@v5.0.0
+
+    - name: Deploy GitHub Pages site
+      uses: actions/deploy-pages@v3.0.2-node.24
