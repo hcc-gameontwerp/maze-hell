@@ -29,7 +29,7 @@ jobs:
           path: coi-serviceworker
 
       - name: Make build script executable
-        run: util/build_uzdoom.sh
+        run: chmod +x util/build_uzdoom.sh
 
       - name: Build
         run: util/build_uzdoom.sh
