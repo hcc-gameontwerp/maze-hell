@@ -20,10 +20,10 @@ jobs:
 
     steps:
       - name: Checkout main branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout coi-serviceworker
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: gzuidhof/coi-serviceworker
           path: coi-serviceworker
@@ -35,7 +35,7 @@ jobs:
         run: util/build_uzdoom.sh
 
       - name: Upload to GitHub Pages
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v3
 
       - name: Deploy GitHub Pages site
-        uses: actions/deploy-pages@v3.0.2-node.24
+        uses: actions/deploy-pages@v4
