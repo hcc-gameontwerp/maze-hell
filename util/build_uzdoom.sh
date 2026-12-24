@@ -32,8 +32,3 @@ sed -i 's|</head>|<script>window.coi={coepCredentialless:()=>false};</script><sc
 
 # Inject JavaScript into UZDoom loader to side-load our PWAD files
 sed -i 's|await resolveSideloadedIwad();|& for(const m of state.mods){const p=IDB_WAD_MOUNT+"/"+m.name;if(m.persisted\&\&!fsExists(p))FS.writeFile(p,await fetchWithProgress(document.location.pathname.replace(/[^/]*$/,m.name)));}|' uzdoom-loader.js
-
-# Build a simple launcher page
-# TODO - dynamically pick up every *.wad; nice job for Jekyll & Liquid!!!
-cp -p ../html/* .
-#ls *.[Ww][Aa][Dd] | sed 's|.*|- [&](uzdoom.html?iwad=freedoom2.wad\&file=&)|;1i # Maze Hell' > index.md
