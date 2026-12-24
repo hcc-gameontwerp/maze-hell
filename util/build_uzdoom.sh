@@ -4,13 +4,12 @@
 # When running this script manually (without GitHub Actions),
 # then first do: git clone https://github.com/gzuidhof/coi-serviceworker.git
 
-# _site is the standard directory name when uploading to GitHub Pages
-# See: https://github.com/actions/upload-pages-artifact#inputs-
-mkdir -p _site
-cd _site
+# Build into temparary folder; is the source folder for jekyll-build-pages
+mkdir -p tmp_jekyll
+cd tmp_jekyll
 
-# Will deploy coi-serviceworker
-cp -p ../coi-serviceworker/coi-serviceworker.min.js .
+# Stuff that needs to be deployed to GitHub Pages
+cp -p ../{markdown,wad}/* ../coi-serviceworker/coi-serviceworker.min.js .
 
 # Download UZDoom software
 # Note: uzdoom.data contains the bundled freedoom{1,2}.wad

@@ -1,7 +1,0 @@
-# Maze Hell
-
-Klik een WAD file om de UZDoom game engine te starten in je browser!
-
-{% for wad in site.static_files %}
-- [{{ wad.name }}](uzdoom.html?iwad=freedoom2.wad&file={{ wad.name | uri_escape }}&warp=1&skill=1)
-{% endfor %}

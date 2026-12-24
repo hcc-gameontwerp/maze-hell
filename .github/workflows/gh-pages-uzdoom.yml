@@ -37,7 +37,7 @@ jobs:
       - name: Build Markdown (Jekyll/Liquid)
         uses: actions/jekyll-build-pages@v1
         with:
-          source: "./wad"
+          source: "./tmp_jekyll"
 
       - name: Upload to GitHub Pages
         uses: actions/upload-pages-artifact@v5
