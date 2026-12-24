@@ -9,12 +9,6 @@
 mkdir -p _site
 cd _site
 
-# Clean start
-rm -rf *
-
-# Will deploy our PWAD files
-cp -pr ../wad/* .
-
 # Will deploy coi-serviceworker
 cp -p ../coi-serviceworker/coi-serviceworker.min.js .
 

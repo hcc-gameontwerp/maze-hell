@@ -31,13 +31,13 @@ jobs:
       - name: Make build script executable
         run: chmod +x util/build_uzdoom.sh
 
+      - name: Build UZDoom engine
+        run: util/build_uzdoom.sh
+
       - name: Build Markdown (Jekyll/Liquid)
         uses: actions/jekyll-build-pages@v1
         with:
           source: "./wad"
-
-      - name: Build UZDoom engine
-        run: util/build_uzdoom.sh
 
       - name: Upload to GitHub Pages
         uses: actions/upload-pages-artifact@v5
