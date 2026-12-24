@@ -3,10 +3,10 @@ name: gh-pages-uzdoom
 on:
   push:
     branches: [ "main" ]
-    paths: [ "wad/**" ]
+    paths: [ "markdown/**", "wad/**" ]
   pull_request:
     branches: [ "main" ]
-    paths: [ "wad/**" ]
+    paths: [ "markdown/**", "wad/**" ]
   workflow_dispatch:
 
 permissions:
@@ -27,9 +27,6 @@ jobs:
         with:
           repository: gzuidhof/coi-serviceworker
           path: coi-serviceworker
-
-      - name: Make build script executable
-        run: chmod +x util/build_uzdoom.sh
 
       - name: Build UZDoom engine
         run: util/build_uzdoom.sh
