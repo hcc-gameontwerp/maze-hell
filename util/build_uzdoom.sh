@@ -4,19 +4,12 @@
 # When running this script manually (without GitHub Actions),
 # then first do: git clone https://github.com/gzuidhof/coi-serviceworker.git
 
-# _site is the standard directory name when uploading to GitHub Pages
-# See: https://github.com/actions/upload-pages-artifact#inputs-
-mkdir -p _site
-cd _site
+# Build into temparary folder; is the source folder for jekyll-build-pages
+mkdir -p tmp_jekyll
+cd tmp_jekyll
 
-# Clean start
-rm -rf *
-
-# Will deploy our PWAD files
-cp -pr ../wad/* .
-
-# Will deploy coi-serviceworker
-cp -p ../coi-serviceworker/coi-serviceworker.min.js .
+# Stuff that needs to be deployed to GitHub Pages
+cp -p ../{markdown,wad}/* ../coi-serviceworker/coi-serviceworker.min.js .
 
 # Download UZDoom software
 # Note: uzdoom.data contains the bundled freedoom{1,2}.wad
@@ -32,8 +25,3 @@ sed -i 's|</head>|<script>window.coi={coepCredentialless:()=>false};</script><sc
 
 # Inject JavaScript into UZDoom loader to side-load our PWAD files
 sed -i 's|await resolveSideloadedIwad();|& for(const m of state.mods){const p=IDB_WAD_MOUNT+"/"+m.name;if(m.persisted\&\&!fsExists(p))FS.writeFile(p,await fetchWithProgress(document.location.pathname.replace(/[^/]*$/,m.name)));}|' uzdoom-loader.js
-
-# Build a simple launcher page
-# TODO - dynamically pick up every *.wad; nice job for Jekyll & Liquid!!!
-cp -p ../html/* .
-#ls *.[Ww][Aa][Dd] | sed 's|.*|- [&](uzdoom.html?iwad=freedoom2.wad\&file=&)|;1i # Maze Hell' > index.md
