@@ -2,13 +2,28 @@
 
 Een verzameling doolhoven, gemaakt met Ultimate Doom Builder.
 
-De WAD files zijn te vinden in folder
-[wad](https://github.com/hcc-gameontwerp/maze-hell/blob/main/wad).
+## Informatie voor spelers
 
-Of speel direct in de web browser:
-[https://hcc-gameontwerp.github.io/maze-hell](https://hcc-gameontwerp.github.io/maze-hell)
+_Dit spel is nog in ontwikkeling._
 
-Met dank aan:
+De meest recente versie van het spel is te vinden op
+[https://hcc-gameontwerp.github.io/maze-hell](https://hcc-gameontwerp.github.io/maze-hell).
+
+Je kunt daar de WAD file(s) downloaden voor gebruik in GZDoom/UZDoom.
+
+Je kunt ook het spel __direct spelen in de webbrowser__, met dank aan:
 - [GitHub Pages](https://docs.github.com/en/pages)
 - [uzdoom-wasm](https://github.com/abootnet/uzdoom-wasm)
 - [coi-serviceworker](https://github.com/gzuidhof/coi-serviceworker)
+
+## Informatie voor ontwikkelaars
+
+Gebruik de volgende folders om bestanden met elkaar uit te wisselen.
+Iedereen kan downloaden,
+alleen [leden](https://github.com/orgs/hcc-gameontwerp/people) kunnen uploaden.
+
+- [doc](https://github.com/hcc-gameontwerp/maze-hell/blob/main/doc): Game Design Document
+- [wad](https://github.com/hcc-gameontwerp/maze-hell/blob/main/wad): WAD files
+
+Forum:
+[https://gamesprogrammeren.freeforums.net/thread/17/mazehell](https://gamesprogrammeren.freeforums.net/thread/17/mazehell)
