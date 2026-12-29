@@ -22,14 +22,17 @@ jobs:
       - name: Checkout main branch
         uses: actions/checkout@v7
 
-      - name: Checkout coi-serviceworker
-        uses: actions/checkout@v7
-        with:
-          repository: gzuidhof/coi-serviceworker
-          path: coi-serviceworker
+      - name: Create temporary directory
+        run: mkdir tmp_jekyll
 
-      - name: Build UZDoom engine
-        run: util/build_uzdoom.sh
+      - name: Download UZDoom engine
+        run: gh release download -R hcc-gameontwerp/wad-showcase -p "*"
+
+      - name: Unzip UZDoom engine
+        run: unzip wad-showcase -d tmp_jekyll
+
+      - name: Copy our assets
+        run: cp -pr markdown/* wad/* tmp_jekyll
 
       - name: Build Markdown (Jekyll/Liquid)
         uses: actions/jekyll-build-pages@v1
