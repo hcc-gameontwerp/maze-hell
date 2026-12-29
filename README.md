@@ -11,12 +11,14 @@ De meest recente versie van het spel is te vinden op
 
 Je kunt daar de WAD file(s) downloaden voor gebruik in GZDoom/UZDoom.
 
-Je kunt ook het spel __direct spelen in de webbrowser__, met dank aan:
+Je kunt er het spel ook __direct spelen in de webbrowser__, mogelijk gemaakt door:
 - [GitHub Pages](https://docs.github.com/en/pages)
 - [uzdoom-wasm](https://github.com/abootnet/uzdoom-wasm)
 - [coi-serviceworker](https://github.com/gzuidhof/coi-serviceworker)
 
 ## Informatie voor ontwikkelaars
+
+![Build](https://github.com/hcc-gameontwerp/maze-hell/actions/workflows/gh-pages-uzdoom.yml/badge.svg)
 
 Gebruik de volgende folders om bestanden met elkaar uit te wisselen.
 Iedereen kan downloaden,
