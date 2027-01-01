@@ -11,6 +11,7 @@ Kies een WAD file uit onderstaande lijst.
 {% endfor %}
 
 Met dank aan:
-- [GitHub Pages](https://docs.github.com/en/pages)
 - [uzdoom-wasm](https://github.com/abootnet/uzdoom-wasm)
+- [freedoom](https://github.com/freedoom/freedoom)
 - [coi-serviceworker](https://github.com/gzuidhof/coi-serviceworker)
+- [GitHub Pages](https://docs.github.com/en/pages)

@@ -11,10 +11,11 @@ De meest recente versie van het spel is te vinden op
 
 Je kunt daar de WAD file(s) downloaden voor gebruik in GZDoom/UZDoom.
 
-Je kunt er het spel ook __direct spelen in de webbrowser__, mogelijk gemaakt door:
-- [GitHub Pages](https://docs.github.com/en/pages)
+Je kunt er het spel ook __direct spelen in de webbrowser__; mede mogelijk gemaakt door:
 - [uzdoom-wasm](https://github.com/abootnet/uzdoom-wasm)
+- [freedoom](https://github.com/freedoom/freedoom)
 - [coi-serviceworker](https://github.com/gzuidhof/coi-serviceworker)
+- [GitHub Pages](https://docs.github.com/en/pages)
 
 ## Informatie voor ontwikkelaars
 
